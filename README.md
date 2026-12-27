@@ -41,9 +41,6 @@ I use Python, Julia, and MATLAB to analyze data, build statistical models, and s
 ### Projects
 ---
 
-- **[Project Name]**
----
-
 - **Insulin Resistance Classification (2005–2024)**  
   Classified insulin resistance across 200,000 health records (200 countries, 20 years) in Python (`scikit-learn`, `pandas`, `NumPy`), comparing pruned Decision Trees, Random Forest, and Gradient Boosting; surfaced HOMA-IR and fasting insulin as key drivers.
 
