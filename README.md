@@ -26,10 +26,11 @@ I use Python and SQL to analyze data, build models, and support data-driven deci
 
 ### Links
 
-- **LinkedIn:** https://www.linkedin.com/in/your-profile
-- **Portfolio:** https://your-portfolio-link.com
+- **LinkedIn:** https://www.linkedin.com/in/odessa-zang
+- **Portfolio:** [https://odessazang.com](https://z4ngy.notion.site/Odessa-s-Data-Portfolio-1da19ed7cd5080ef8699d4a67f0bc87c)
 
 ### Projects
+---
 
 - **[Project Name]**
   Short 1–2 sentence description of what you built, the tools you used, and what it focused on.
